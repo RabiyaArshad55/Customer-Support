@@ -1,0 +1,6 @@
+{
+  "name": "Customer Support Agent",
+  "description": "Full-stack Restaurant AI Customer Support with JWT Auth, Admin Dashboard, Order Tracker, Gemini AI Router, and ChromaDB RAG FAQ Engine",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
