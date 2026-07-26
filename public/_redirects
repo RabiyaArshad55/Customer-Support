@@ -1,6 +1,6 @@
 # Netlify Redirects Configuration
 # Proxy API requests to Railway backend (update URL to your actual Railway app URL after deploying backend)
-/api/*  https://customer-support-backend.up.railway.app/api/:splat  200
+/api/*  https://customer-support-production-fad3.up.railway.app/api/:splat  200
 
 # Single Page Application (SPA) routing fallback
 /*  /index.html  200
