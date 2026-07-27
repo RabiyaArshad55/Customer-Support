@@ -420,21 +420,16 @@ Please follow existing code style and include comments/documentation for new age
 
 ---
 
-## 📄 License
 
-This project is licensed under the **MIT License**. See the [LICENSE](./LICENSE) file for full details.
 
 ---
 
 ## 👤 Author
 
-**Your Name**
+**Rabiya Arshad**
 AI/Full-Stack Developer
 
-- 🌐 Portfolio: [yourportfolio.com](https://yourportfolio.com)
-- 💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- 🐙 GitHub: [@your-username](https://github.com/your-username)
-- 📧 Email: your.email@example.com
+
 
 ---
 
